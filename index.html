@@ -154,6 +154,29 @@ footer ul{padding-left:18px;margin:10px 0}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.g img{transition:none}html{scroll-behavior:auto}}
+
+/* --- 전화 전환 개선 --- */
+.news{display:inline-flex;align-items:center;gap:8px;background:#d61e26;color:#fff;font-weight:700;font-size:14px;padding:6px 14px;border-radius:20px;margin:0 8px 14px 0}
+.news:before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.btn.callpri{background:#fff;color:var(--teal);font-size:18px}
+.btn.callpri b{font-size:20px}
+.real .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.real figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#ddd;aspect-ratio:4/5}
+.real figure img{width:100%;height:100%;object-fit:cover;display:block}
+.real figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,35,42,.82);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:14px}
+.real .badge{display:inline-block;background:#d61e26;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;margin-left:8px;vertical-align:middle}
+.cta-strip{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--teal);color:#fff;border-radius:14px;padding:18px 20px}
+.cta-strip p{margin:0;font-weight:700;font-size:17px}
+.cta-strip .btn{background:#fff;color:var(--teal)}
+@media(max-width:860px){.real .grid{grid-template-columns:repeat(2,1fr)}}
+.sticky{grid-template-columns:1.5fr 1fr 1fr!important;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.sticky .call{flex-direction:column;gap:0;line-height:1.15;animation:pulse 2.2s infinite}
+.sticky .call small{font-size:12px;font-weight:500;opacity:.9}
+.sticky .sms{background:#fff;color:var(--teal);border:1px solid var(--teal)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,70,83,.45)}60%{box-shadow:0 0 0 10px rgba(0,70,83,0)}}
+@media(min-width:861px){.sticky{display:grid!important;left:auto;right:24px;bottom:24px;width:480px;border-radius:16px;border:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){.sticky .call,.news:before{animation:none}}
 </style>
 </head>
 <body>
@@ -162,7 +185,7 @@ footer ul{padding-left:18px;margin:10px 0}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#">이안 더팰리스<small>화성</small></a>
-    <nav><a href="#danji">단지</a><a href="#demand">임대 수요</a><a href="#loc">입지</a><a href="#unit">평면</a><a href="#visit">홍보관 예약</a></nav>
+    <nav><a href="#danji">단지</a><a href="#demand">임대 수요</a><a href="#loc">입지</a><a href="#unit">평면</a><a href="#real">홍보관 실사</a><a href="#visit">홍보관 예약</a></nav>
     <a class="tel-top" href="tel:0315393609">031-539-3609</a>
   </div>
 </header>
@@ -173,13 +196,13 @@ footer ul{padding-left:18px;margin:10px 0}
     <img src="img/wall.jpg" alt="한옥 담장 너머로 보이는 이안 더팰리스 화성 단지 CG">
   </picture>
   <div class="wrap">
-    <span class="tag">화성 기안동 · 민간임대</span>
+    <span class="news">2026.12.4 화성시 지구단위계획 접수</span><span class="tag">화성 기안동 · 민간임대</span>
     <span class="num">1,472<small>세대</small></span>
     <h1>기안동에 들어서는 대단지, 이안 더팰리스 화성</h1>
     <p>15개동, 지하 2층부터 지상 22층까지. 숲과 연못을 끼고 앉은 단지에 커뮤니티와 학교를 가까이 두었습니다.</p>
     <div class="btns">
-      <a class="btn pri" href="#visit">홍보관 방문 예약</a>
-      <a class="btn ghost" href="tel:0315393609">031-539-3609</a>
+      <a class="btn callpri" href="tel:0315393609">전화 예약 <b>031-539-3609</b></a>
+      <a class="btn ghost" href="#visit">방문 예약 신청</a>
     </div>
   </div>
   <span class="cg">CG 이미지 · 실제와 다를 수 있음</span>
@@ -294,6 +317,29 @@ footer ul{padding-left:18px;margin:10px 0}
   </div>
 </section>
 
+<section class="band white real" id="real">
+  <div class="wrap reveal">
+    <span class="kicker">홍보관 실사</span>
+    <h2>CG가 아니라 <em>직접 찍은 사진</em>입니다<span class="badge">실사</span></h2>
+    <p class="lead">수원역 옆 홍보관에 실제 크기로 꾸민 유닛과 단지 모형이 있습니다. 사진보다 실물이 훨씬 넓습니다.</p>
+    <div class="grid">
+      <figure><img src="img/r1.jpg" alt="홍보관 단지 모형 실사" loading="lazy" width="720" height="900"><figcaption>단지 모형</figcaption></figure>
+      <figure><img src="img/r2.jpg" alt="홍보관 아일랜드 주방 실사" loading="lazy" width="720" height="900"><figcaption>아일랜드 주방</figcaption></figure>
+      <figure><img src="img/r3.jpg" alt="홍보관 워크인 팬트리 실사" loading="lazy" width="720" height="900"><figcaption>워크인 팬트리</figcaption></figure>
+      <figure><img src="img/r4.jpg" alt="홍보관 거실 실사" loading="lazy" width="720" height="900"><figcaption>거실</figcaption></figure>
+      <figure><img src="img/r5.jpg" alt="홍보관 안방 실사" loading="lazy" width="720" height="900"><figcaption>안방</figcaption></figure>
+      <figure><img src="img/r6.jpg" alt="홍보관 워크인 드레스룸 실사" loading="lazy" width="720" height="900"><figcaption>워크인 드레스룸</figcaption></figure>
+      <figure><img src="img/r7.jpg" alt="홍보관 아이방 실사" loading="lazy" width="720" height="900"><figcaption>아이방</figcaption></figure>
+      <figure><img src="img/r8.jpg" alt="홍보관 욕실 실사" loading="lazy" width="720" height="900"><figcaption>욕실</figcaption></figure>
+    </div>
+    <div class="cta-strip">
+      <p>예약하시면 기다림 없이 1:1로 안내합니다 · 발렛 주차</p>
+      <a class="btn" href="tel:0315393609">031-539-3609 전화하기</a>
+    </div>
+    <p class="small">※ 홍보관 연출 유닛으로 가구·소품·마감재는 실제 시공과 다를 수 있습니다.</p>
+  </div>
+</section>
+
 <section class="band price">
   <div class="wrap reveal">
     <span class="kicker">계약 안내</span>
@@ -357,8 +403,9 @@ footer ul{padding-left:18px;margin:10px 0}
 </footer>
 
 <div class="sticky">
-  <a class="btn call" href="tel:0315393609">전화 예약</a>
-  <a class="btn pri" href="#visit">방문 예약 신청</a>
+  <a class="btn call" href="tel:0315393609">전화 예약<small>031-539-3609</small></a>
+  <a class="btn sms" href="sms:01053056804">문자 상담</a>
+  <a class="btn pri" href="#visit">방문 신청</a>
 </div>
 
 <script>
