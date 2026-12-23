@@ -167,6 +167,7 @@ function naverCnv(type) {
 document.addEventListener("click", function (e) {
   if (e.target.closest('a[href^="tel:"]')) naverCnv("4");
   else if (e.target.closest('a[href^="sms:"]')) naverCnv("5");
+  else if (e.target.closest('a[href*="map.naver.com"]')) naverCnv("3");
 });
 </script>
 </body>
