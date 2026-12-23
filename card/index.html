@@ -157,16 +157,16 @@ if (window.wcs) {
 }
 </script>
 <script type="text/javascript">
-function naverCnv() {
+function naverCnv(type) {
   if (window.wcs) {
     var _nasa = {};
-    _nasa["cnv"] = wcs.cnv("4", "1");
+    _nasa["cnv"] = wcs.cnv(type || "4", "1");
     wcs_do(_nasa);
   }
 }
 document.addEventListener("click", function (e) {
-  var a = e.target.closest('a[href^="tel:"]');
-  if (a) naverCnv();
+  if (e.target.closest('a[href^="tel:"]')) naverCnv("4");
+  else if (e.target.closest('a[href^="sms:"]')) naverCnv("5");
 });
 </script>
 </body>
