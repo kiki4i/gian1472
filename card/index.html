@@ -146,5 +146,28 @@ a.b:focus-visible,button.b:focus-visible,.flip:focus-visible{outline:3px solid v
   });
 }
 </script>
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+if (!wcs_add) var wcs_add={};
+wcs_add["wa"] = "s_1b72c7c68f37";
+if (!_nasa) var _nasa={};
+if (window.wcs) {
+  wcs.inflow();
+  wcs_do();
+}
+</script>
+<script type="text/javascript">
+function naverCnv() {
+  if (window.wcs) {
+    var _nasa = {};
+    _nasa["cnv"] = wcs.cnv("4", "1");
+    wcs_do(_nasa);
+  }
+}
+document.addEventListener("click", function (e) {
+  var a = e.target.closest('a[href^="tel:"]');
+  if (a) naverCnv();
+});
+</script>
 </body>
 </html>

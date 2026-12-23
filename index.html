@@ -442,6 +442,7 @@ footer ul{padding-left:18px;margin:10px 0}
     const body = `[이안 더팰리스 방문예약]\n이름: ${nm}\n연락처: ${ph}` + (dt ? `\n희망일: ${dt}` : '') + `\n관심: ${ty}` + (mm ? `\n문의: ${mm}` : '');
     const ua = navigator.userAgent;
     if (/Android|iPhone|iPad|iPod/i.test(ua)) {
+      if (typeof naverCnv === 'function') naverCnv();
       location.href = 'sms:01053056804' + (/iPhone|iPad|iPod/i.test(ua) ? '&' : '?') + 'body=' + encodeURIComponent(body);
       msg.textContent = '문자 앱이 열리면 [보내기]만 눌러 주세요. 확인 후 예약 연락을 드립니다.';
     } else {
@@ -449,6 +450,29 @@ footer ul{padding-left:18px;margin:10px 0}
     }
   });
 }
+</script>
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+if (!wcs_add) var wcs_add={};
+wcs_add["wa"] = "s_1b72c7c68f37";
+if (!_nasa) var _nasa={};
+if (window.wcs) {
+  wcs.inflow();
+  wcs_do();
+}
+</script>
+<script type="text/javascript">
+function naverCnv() {
+  if (window.wcs) {
+    var _nasa = {};
+    _nasa["cnv"] = wcs.cnv("4", "1");
+    wcs_do(_nasa);
+  }
+}
+document.addEventListener("click", function (e) {
+  var a = e.target.closest('a[href^="tel:"]');
+  if (a) naverCnv();
+});
 </script>
 </body>
 </html>
