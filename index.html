@@ -174,12 +174,15 @@ footer ul{padding-left:18px;margin:10px 0}
 .cta-strip p{margin:0;font-weight:700;font-size:17px}
 .cta-strip .btn{background:#fff;color:var(--teal)}
 @media(max-width:860px){.real .grid{grid-template-columns:repeat(2,1fr)}}
-.sticky{grid-template-columns:1.5fr 1fr 1fr!important;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.btn.kakao{background:#FEE500;color:#000}
+.sticky .btn{padding:0 4px}
+@media(max-width:480px){.sticky{gap:6px;padding-left:8px;padding-right:8px}.sticky a{font-size:15px}}
+.sticky{grid-template-columns:1.35fr 1fr 1fr 1fr!important;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
 .sticky .call{flex-direction:column;gap:0;line-height:1.15;animation:pulse 2.2s infinite}
 .sticky .call small{font-size:12px;font-weight:500;opacity:.9}
 .sticky .sms{background:#fff;color:var(--teal);border:1px solid var(--teal)}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,70,83,.45)}60%{box-shadow:0 0 0 10px rgba(0,70,83,0)}}
-@media(min-width:861px){.sticky{display:grid!important;left:auto;right:24px;bottom:24px;width:480px;border-radius:16px;border:1px solid var(--line)}}
+@media(min-width:861px){.sticky{display:grid!important;left:auto;right:24px;bottom:24px;width:580px;border-radius:16px;border:1px solid var(--line)}}
 @media(prefers-reduced-motion:reduce){.sticky .call,.news:before{animation:none}}
 </style>
 </head>
@@ -211,6 +214,7 @@ footer ul{padding-left:18px;margin:10px 0}
     <p>15개동, 지하 2층부터 지상 22층까지. 숲과 연못을 끼고 앉은 단지에 커뮤니티와 학교를 가까이 두었습니다.</p>
     <div class="btns">
       <a class="btn callpri" href="tel:0315393609">전화 예약 <b>031-539-3609</b></a>
+      <a class="btn kakao" href="https://pf.kakao.com/_NCikX/chat" target="_blank" rel="noopener">카톡 상담</a>
       <a class="btn ghost" href="#visit">방문 예약 신청</a>
     </div>
   </div>
@@ -413,6 +417,7 @@ footer ul{padding-left:18px;margin:10px 0}
 <div class="sticky">
   <a class="btn call" href="tel:0315393609">전화 예약<small>031-539-3609</small></a>
   <a class="btn sms" href="sms:01053056804">문자 상담</a>
+  <a class="btn kakao" href="https://pf.kakao.com/_NCikX/chat" target="_blank" rel="noopener">카톡 상담</a>
   <a class="btn pri" href="#visit">방문 신청</a>
 </div>
 
@@ -481,6 +486,7 @@ document.addEventListener("click", function (e) {
   if (e.target.closest('a[href^="tel:"]')) naverCnv("4");
   else if (e.target.closest('a[href^="sms:"]')) naverCnv("5");
   else if (e.target.closest('a[href*="map.naver.com"]')) naverCnv("3");
+  else if (e.target.closest('a[href*="pf.kakao.com"]')) naverCnv("2");
 });
 </script>
 </body>
