@@ -56,6 +56,10 @@ h2{font-size:clamp(26px,4.4vw,38px);color:var(--teal)}
 .hero .num small{font-size:.32em;font-weight:700;margin-left:6px}
 .hero h1{font-size:clamp(24px,3.8vw,38px);font-weight:700;margin-top:10px}
 .hero p{font-size:clamp(16px,2.1vw,18px);margin:12px 0 24px;max-width:600px;color:#eef4f3}
+.hero .offer{width:fit-content;max-width:100%;margin-top:16px;padding:12px 14px;border-left:4px solid var(--green);border-radius:0 10px 10px 0;background:rgba(0,35,42,.72);word-break:keep-all}
+.hero .offer strong{display:block;font-size:clamp(15px,2.5vw,25px);font-weight:700;line-height:1.45}
+.hero .offer em{font-style:normal;color:#c5ec8a;white-space:nowrap}
+.hero .offer small{display:block;font-size:13px;line-height:1.5;margin-top:6px;color:#e3ecea}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:10px;font:700 17px "Noto Sans KR";text-decoration:none;cursor:pointer;border:0;white-space:nowrap}
 .btn.pri{background:var(--green);color:#10340f}
@@ -197,9 +201,14 @@ footer ul{padding-left:18px;margin:10px 0}
     <img src="img/wall.jpg" alt="한옥 담장 너머로 보이는 이안 더팰리스 화성 단지 CG">
   </picture>
   <div class="wrap">
-    <span class="news">2026.12.4 화성시 지구단위계획 접수</span><span class="tag">화성 기안동 · 민간임대</span>
+    <span class="news">2026.12.4 화성시 지구단위계획 접수</span><span class="tag">신축 대단지 총 1,472세대</span>
     <span class="num">1,472<small>세대</small></span>
     <h1>기안동에 들어서는 대단지, 이안 더팰리스 화성</h1>
+    <div class="offer">
+      <strong>84A(34평형) 임대보증금 <em>3억 2,543만 원~</em></strong>
+      <strong>월 임대료 0원 · 만 19세 이상 무주택 요건 없음</strong>
+      <small>보증금은 예정 금액이며 사업 진행에 따라 변동될 수 있습니다 · 관리비 별도</small>
+    </div>
     <p>15개동, 지하 2층부터 지상 22층까지. 숲과 연못을 끼고 앉은 단지에 커뮤니티와 학교를 가까이 두었습니다.</p>
     <div class="btns">
       <a class="btn callpri" href="tel:01053056804">전화 예약 <b>010-5305-6804</b></a>
@@ -334,7 +343,7 @@ footer ul{padding-left:18px;margin:10px 0}
       <figure><img src="img/r8.jpg" alt="홍보관 욕실 실사" loading="lazy" width="720" height="900"><figcaption>욕실</figcaption></figure>
     </div>
     <div class="cta-strip">
-      <p>예약하시면 기다림 없이 1:1로 안내합니다 · 발렛 주차</p>
+      <p>예약제로 운영됩니다 · 예약하시면 기다림 없이 1:1로 안내합니다</p>
       <a class="btn" href="tel:01053056804">010-5305-6804 전화하기</a>
     </div>
     <p class="small">※ 홍보관 연출 유닛으로 가구·소품·마감재는 실제 시공과 다를 수 있습니다.</p>
@@ -357,13 +366,12 @@ footer ul{padding-left:18px;margin:10px 0}
 <section class="band" id="visit">
   <div class="wrap reveal">
     <span class="kicker">홍보관 방문</span>
-    <h2>홍보관은 예약제로 운영합니다</h2>
-    <p class="lead">방문 전에 꼭 전화로 예약해 주세요. 예약하신 시간에 맞춰 상담을 준비하고, 주차는 발렛으로 도와드립니다.</p>
+    <h2>홍보관은 예약제로 운영됩니다</h2>
+    <p class="lead">방문 전에 꼭 전화로 예약해 주세요. 예약하신 시간에 맞춰 상담을 준비합니다.</p>
     <div class="visit">
       <div class="who">
         <div class="rows">
           <div class="row"><span class="ic">1</span><div><b>예약 필수</b><p>방문 전 전화 또는 아래 신청으로 날짜·시간을 정해 주세요.</p></div></div>
-          <div class="row"><span class="ic">P</span><div><b>발렛 주차</b><p>홍보관 앞에서 발렛 주차로 안내해 드립니다.</p></div></div>
           <div class="row"><span class="ic">⌖</span><div><b>홍보관 위치</b><p>경기도 수원시 권선구 수인로 11</p></div></div>
         </div>
         <a class="big" href="tel:01053056804">010-5305-6804</a>
